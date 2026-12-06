@@ -1,2 +1,3 @@
 # project-aether
-Nephelis Industries - Project AETHER: Probe to Venus habitable cloud layer and pathway to floating habitats for multi-planetary life extension. Launch 2027.
+
+This repository is superseded. Project AETHER now lives at [ehreng/Nephelis](https://github.com/ehreng/Nephelis) and [www.nephelisindustries.com](https://www.nephelisindustries.com/).
